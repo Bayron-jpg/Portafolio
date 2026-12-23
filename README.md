@@ -8,9 +8,10 @@
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css&logoColor=white)
 
 <img src="./src/assets/banner.jpg" alt="Banner Analista Programador - Fullstack" width="100%" />
-</div>
 
 [![Ver portafolio](https://img.shields.io/badge/🚀%20Ver%20portafolio-20232A?style=for-the-badge)](https://bayron-jpg.github.io/Portafolio/)
+
+</div>
 
 ## Sobre mí
 
