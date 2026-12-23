@@ -46,15 +46,14 @@ Estudiante de **Analista Programador** (Duoc UC, San Bernardo) con base técnica
 
 ```text
 Portafolio/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
 ├── public/
-│   ├── favicon.svg
-│   └── icons.svg
+│   └── icon.svg
 ├── src/
 │   ├── assets/
-│   │   ├── banner.jpg
-│   │   ├── hero.png
-│   │   ├── react.svg
-│   │   └── vite.svg
+│   │   └── banner-v1.jpg
 │   ├── App.css
 │   ├── App.jsx
 │   ├── index.css
@@ -68,3 +67,14 @@ Portafolio/
 └── vite.config.js
 ```
 
+## Contacto
+
+Para consultas, oportunidades o conectar profesionalmente:
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/bayurrut/)
+[![Correo](https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bayron221906@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bayron-jpg)
+
+</div>
