@@ -7,7 +7,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css&logoColor=white)
 
-<img src="./src/assets/banner.jpg" alt="Banner Analista Programador-Fullstack" width="100%" />
+<img src="./src/assets/banner-v1.jpg" alt="Banner Analista Programador-Fullstack" width="100%" />
 
 [![Ver portafolio](https://img.shields.io/badge/🚀%20Ver%20portafolio-20232A?style=for-the-badge)](https://bayron-jpg.github.io/Portafolio/)
 
