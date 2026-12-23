@@ -7,8 +7,7 @@
 
 <div align="center">
 
-# Bayron Urrutia - Analista Programador
-**Portafolio web estático · Perfil técnico y proyectos**
+<img src="./src/assets/banner.jpg" alt="Banner Analista Programador - Fullstack" width="100%" />
 
 </div>
 
