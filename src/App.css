@@ -47,6 +47,78 @@ body {
   background: transparent;
 }
 
+.inicio-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 1.5rem 2rem;
+}
+
+.inicio-subtitulo {
+  margin: 0;
+  font-size: clamp(0.8rem, 2.5vw, 1.125rem);
+  font-weight: 320;
+  line-height: 1.3;
+  text-align: center;
+  color: transparent;
+  -webkit-text-stroke: 0.3px var(--color-texto);
+  background-image: linear-gradient(
+    100deg,
+    var(--color-secundario),
+    var(--color-texto)
+  );
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 0% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  transition:
+    background-size 350ms ease,
+    -webkit-text-stroke-color 350ms ease,
+    filter 350ms ease;
+}
+
+.text-hover-effect {
+  width: fit-content;
+  max-width: 100%;
+  color: var(--color-texto);
+}
+
+.text-hover-effect span {
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  font-size: clamp(2rem, 8vw, 5.5rem);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+  white-space: nowrap;
+  color: transparent;
+  -webkit-text-stroke: 1.25px var(--color-texto);
+  background-image: linear-gradient(
+    100deg,
+    var(--color-secundario),
+    var(--color-texto)
+  );
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 0% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  transition:
+    background-size 350ms ease,
+    -webkit-text-stroke-color 350ms ease,
+    filter 350ms ease;
+}
+
+.inicio-hero:hover .text-hover-effect span,
+.inicio-hero:hover .inicio-subtitulo {
+  -webkit-text-stroke-color: transparent;
+  background-size: 100% 100%;
+  filter: drop-shadow(0 0 10px var(--color-boton-hover));
+}
+
 .header {
   min-height: 72px;
   border-bottom: 1px solid transparent;
@@ -136,6 +208,10 @@ body {
 }
 
 @media (max-width: 768px) {
+  .inicio-hero {
+    padding: 1rem 1.5rem;
+  }
+
   .header {
     min-height: 64px;
   }
@@ -180,6 +256,14 @@ body {
 
   .header__nav .nav-link {
     text-align: right;
+  }
+}
+
+@media (hover: none) {
+  .text-hover-effect span,
+  .inicio-subtitulo {
+    -webkit-text-stroke-color: transparent;
+    background-size: 100% 100%;
   }
 }
 

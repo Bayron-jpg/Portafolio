@@ -1,5 +1,6 @@
 import { Encabezado } from '../components/organisms/Encabezado'
 import { PiePagina } from '../components/organisms/PiePagina'
+import { TextHoverEffect } from '../components/ui/text-hover-effect'
 import { PlantillaPrincipal } from '../templates/PlantillaPrincipal'
 
 export function PaginaInicio({ modoClaro, onAlternarTema }) {
@@ -30,6 +31,13 @@ export function PaginaInicio({ modoClaro, onAlternarTema }) {
           firma="© 2026 Bayron Urrutia"
         />
       }
-    />
+    >
+      <section className="inicio-hero" aria-label="Presentación">
+        <TextHoverEffect text="Bayron Urrutia" />
+        <p className="inicio-subtitulo">
+          Analista Programador - Desarrollador FullStack
+        </p>
+      </section>
+    </PlantillaPrincipal>
   )
 }

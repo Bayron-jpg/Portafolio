@@ -61,9 +61,11 @@ Portafolio/
 │   │   ├── molecules/
 │   │   │   ├── DatosContacto.jsx
 │   │   │   └── NavegacionPie.jsx
-│   │   └── organisms/
+│   │   ├── organisms/
 │   │       ├── Encabezado.jsx
 │   │       └── PiePagina.jsx
+│   │   └── ui/
+│   │       └── text-hover-effect.jsx
 │   ├── pages/
 │   │   └── PaginaInicio.jsx
 │   ├── templates/
