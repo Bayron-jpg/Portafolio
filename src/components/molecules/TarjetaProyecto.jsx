@@ -48,24 +48,36 @@ export function TarjetaProyecto({ proyecto }) {
           </ul>
         )}
       </Card.Body>
-      {(enlace || descarga || github) && (
-        <Card.Footer className="d-flex align-items-center gap-3">
+      {(id || enlace || descarga || github) && (
+        <Card.Footer className="d-flex flex-wrap align-items-center justify-content-start gap-3">
+          {descarga && (
+            <Button
+              href={descarga}
+              className="proyecto-card__download proyecto-card__accion"
+            >
+              Descargar
+            </Button>
+          )}
+          {id && (
+            <Button
+              href={`#proyecto/${id}`}
+              variant="outline-secondary"
+              className="proyecto-card__ver-detalles proyecto-card__accion"
+            >
+              Ver detalles
+            </Button>
+          )}
           {enlace && (
             <Card.Link href={enlace} className="proyecto-card__enlace">
               Ver proyecto
             </Card.Link>
-          )}
-          {descarga && (
-            <Button href={descarga} className="proyecto-card__download">
-              Descargar
-            </Button>
           )}
           {github && (
             <Button
               href={github}
               target="_blank"
               rel="noreferrer"
-              className="boton-github"
+              className="boton-github proyecto-card__accion"
             >
               Ver en GitHub
             </Button>

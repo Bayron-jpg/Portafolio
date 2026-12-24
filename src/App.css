@@ -213,10 +213,28 @@ body {
 }
 
 .proyecto-card__enlace,
+.proyecto-card__ver-detalles.btn,
 .proyecto-card__download.btn,
 .boton-github.btn {
   position: relative;
   z-index: 2;
+}
+
+.proyecto-card__accion.btn {
+  padding: 0.35rem 0.65rem;
+  font-size: 0.9rem;
+  line-height: 1.25;
+}
+
+.proyecto-card__ver-detalles.btn {
+  color: var(--color-texto);
+  border-color: var(--color-borde);
+}
+
+.proyecto-card__ver-detalles.btn:hover {
+  color: var(--color-texto);
+  border-color: var(--color-secundario);
+  background: var(--color-boton-hover);
 }
 
 .proyecto-card__download.btn {
