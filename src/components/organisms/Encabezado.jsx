@@ -8,9 +8,16 @@ export function Encabezado({
   onAlternarTema,
 }) {
   const [destinoActivo, setDestinoActivo] = useState(null)
+  const [expandido, setExpandido] = useState(false)
 
   return (
-    <Navbar id="inicio" expand="md" className="header">
+    <Navbar
+      id="inicio"
+      expand="md"
+      className="header"
+      expanded={expandido}
+      onToggle={setExpandido}
+    >
       <Container className="header__container">
         <Navbar.Brand
           href="#inicio"
@@ -31,7 +38,10 @@ export function Encabezado({
                 key={destino}
                 href={destino}
                 active={destino === destinoActivo}
-                onClick={() => setDestinoActivo(destino)}
+                onClick={() => {
+                  setDestinoActivo(destino)
+                  setExpandido(false)
+                }}
               >
                 {etiqueta}
               </Nav.Link>
