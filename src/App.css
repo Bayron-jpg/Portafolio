@@ -504,26 +504,6 @@ body {
   object-fit: contain;
 }
 
-.capturas-modal__controles {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: center;
-  border-color: var(--color-borde);
-}
-
-.capturas-modal__controles .btn:first-child {
-  justify-self: start;
-}
-
-.capturas-modal__controles .btn:last-child {
-  justify-self: end;
-}
-
-.capturas-modal__controles span {
-  color: var(--color-enlace-activo);
-  text-align: center;
-}
-
 .detalle-proyecto__sin-capturas {
   margin: 0;
   color: var(--color-enlace-activo);
