@@ -2,12 +2,61 @@ import autodocs from '../assets/proyectos/autodocs.png'
 import kaiju from '../assets/proyectos/kaiju.jpg'
 import sonidovivo from '../assets/proyectos/sonidovivo.png'
 import biblioteca from '../assets/proyectos/biblioteca.png'
+import kaijuLogin from '../assets/capturas/kaiju/1.Login.png'
+import kaijuCatalogo from '../assets/capturas/kaiju/2.Catalogo.png'
+import kaijuDetalleProducto from '../assets/capturas/kaiju/3.DetalleProducto.png'
+import kaijuAdmin1 from '../assets/capturas/kaiju/4.AdminPT1.png'
+import kaijuAdmin2 from '../assets/capturas/kaiju/5.AdminPT2.png'
+import kaijuAdmin3 from '../assets/capturas/kaiju/6.AdminPT3.png'
+import kaijuStock1 from '../assets/capturas/kaiju/7.StockPT1.png'
+import kaijuStock2 from '../assets/capturas/kaiju/8.StockPT2.png'
 
 export const capturas = [
   {
     proyectoId: 'proyecto-academico-1',
     capturaPrincipal: kaiju,
-    capturasAdicionales: [],
+    capturasAdicionales: [
+      {
+        grupo: 'Pantallas de App Kaiju',
+        titulo: 'Inicio de sesión',
+        imagen: kaijuLogin,
+      },
+      {
+        grupo: 'Pantallas de App Kaiju',
+        titulo: 'Catálogo',
+        imagen: kaijuCatalogo,
+      },
+      {
+        grupo: 'Pantallas de App Kaiju',
+        titulo: 'Detalle del producto',
+        imagen: kaijuDetalleProducto,
+      },
+      {
+        grupo: 'Pantallas de App Kaiju',
+        titulo: 'Administración 1',
+        imagen: kaijuAdmin1,
+      },
+      {
+        grupo: 'Pantallas de App Kaiju',
+        titulo: 'Administración 2',
+        imagen: kaijuAdmin2,
+      },
+      {
+        grupo: 'Pantallas de App Kaiju',
+        titulo: 'Administración 3',
+        imagen: kaijuAdmin3,
+      },
+      {
+        grupo: 'Pantallas de App Kaiju',
+        titulo: 'Gestión de stock 1',
+        imagen: kaijuStock1,
+      },
+      {
+        grupo: 'Pantallas de App Kaiju',
+        titulo: 'Gestión de stock 2',
+        imagen: kaijuStock2,
+      },
+    ],
   },
   {
     proyectoId: 'proyecto-academico-2',
