@@ -12,7 +12,7 @@ export function AnimacionBienvenida({ onCompletar }) {
         className="animacion-bienvenida__circulo"
         onAnimationEnd={onCompletar}
       />
-      <span className="animacion-bienvenida__titulo">Bienvenido(a)</span>
+      <span className="animacion-bienvenida__titulo">Bienvenido(a)  :)</span>
     </div>
   )
 }
