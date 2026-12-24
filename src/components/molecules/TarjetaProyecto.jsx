@@ -1,7 +1,15 @@
-import { Card } from 'react-bootstrap'
+import { Button, Card } from 'react-bootstrap'
 
 export function TarjetaProyecto({ proyecto }) {
-  const { imagen, titulo, descripcion, tecnologias = [], enlace } = proyecto
+  const {
+    imagen,
+    titulo,
+    descripcion,
+    tecnologias = [],
+    enlace,
+    descarga,
+    id,
+  } = proyecto
 
   return (
     <Card className="proyecto-card h-100">
@@ -17,7 +25,19 @@ export function TarjetaProyecto({ proyecto }) {
         </div>
       )}
       <Card.Body>
-        <Card.Title>{titulo}</Card.Title>
+        <Card.Title>
+          {id ? (
+            <Card.Link
+              href={`#proyecto/${id}`}
+              className="proyecto-card__detalle stretched-link"
+              aria-label={`Ver detalles de ${titulo}`}
+            >
+              {titulo}
+            </Card.Link>
+          ) : (
+            titulo
+          )}
+        </Card.Title>
         <Card.Text>{descripcion}</Card.Text>
         {tecnologias.length > 0 && (
           <ul className="proyecto-card__tecnologias" aria-label="Tecnologías">
@@ -27,9 +47,18 @@ export function TarjetaProyecto({ proyecto }) {
           </ul>
         )}
       </Card.Body>
-      {enlace && (
-        <Card.Footer>
-          <Card.Link href={enlace}>Ver proyecto</Card.Link>
+      {(id || enlace || descarga) && (
+        <Card.Footer className="d-flex align-items-center gap-3">
+          {enlace && (
+            <Card.Link href={enlace} className="proyecto-card__enlace">
+              Ver proyecto
+            </Card.Link>
+          )}
+          {descarga && (
+            <Button href={descarga} className="proyecto-card__download">
+              Descargar
+            </Button>
+          )}
         </Card.Footer>
       )}
     </Card>

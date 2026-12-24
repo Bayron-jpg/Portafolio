@@ -60,9 +60,11 @@ Portafolio/
 │   │   │   └── BotonCopiarCorreo.jsx
 │   │   ├── molecules/
 │   │   │   ├── DatosContacto.jsx
+│   │   │   ├── GaleriaCapturasProyecto.jsx
 │   │   │   ├── NavegacionPie.jsx
 │   │   │   └── TarjetaProyecto.jsx
 │   │   ├── organisms/
+│   │   │   ├── DetalleProyecto.jsx
 │   │   │   ├── Encabezado.jsx
 │   │   │   ├── PiePagina.jsx
 │   │   │   └── SeccionProyectos.jsx
@@ -71,6 +73,7 @@ Portafolio/
 │   ├── data/
 │   │   └── proyectos.js
 │   ├── pages/
+│   │   ├── PaginaDetalleProyecto.jsx
 │   │   └── PaginaInicio.jsx
 │   ├── templates/
 │   │   └── PlantillaPrincipal.jsx
