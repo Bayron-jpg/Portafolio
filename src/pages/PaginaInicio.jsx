@@ -1,5 +1,5 @@
-import { Encabezado } from '../organisms/Encabezado'
-import { PiePagina } from '../organisms/PiePagina'
+import { Encabezado } from '../components/organisms/Encabezado'
+import { PiePagina } from '../components/organisms/PiePagina'
 import { PlantillaPrincipal } from '../templates/PlantillaPrincipal'
 
 export function PaginaInicio() {
@@ -21,9 +21,9 @@ export function PaginaInicio() {
       }
       footer={
         <PiePagina
-          nombre="Nombre: Bayron Urrutia Flores"
-          ubicacion="Ubicación: El Bosque, Región Metropolitana"
-          correo="Correo: bayron221906@gmail.com"
+          nombre="Bayron Alexander Urrutia Flores"
+          ubicacion="El Bosque, Región Metropolitana"
+          correo="bayron221906@gmail.com"
           elementosNavegacion={elementosNavegacion}
           firma="© 2026 Bayron Urrutia"
         />

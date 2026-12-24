@@ -1,16 +1,13 @@
 import { useState } from 'react'
 import { Button } from 'react-bootstrap'
+import { copiarTextoAlPortapapeles } from '../../utils/copiarTextoAlPortapapeles'
 
 export function BotonCopiarCorreo({ correo }) {
   const [mensaje, setMensaje] = useState('')
 
   async function copiarCorreo() {
     try {
-      if (!navigator.clipboard?.writeText) {
-        throw new Error('Clipboard API is unavailable')
-      }
-
-      await navigator.clipboard.writeText(correo)
+      await copiarTextoAlPortapapeles(correo)
       setMensaje('Correo copiado.')
     } catch {
       setMensaje('No se pudo copiar. Copia el correo manualmente.')

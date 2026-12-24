@@ -1,5 +1,4 @@
 import { Col, Container, Row } from 'react-bootstrap'
-import { FirmaPie } from '../atoms/FirmaPie'
 import { DatosContacto } from '../molecules/DatosContacto'
 import { NavegacionPie } from '../molecules/NavegacionPie'
 
@@ -26,7 +25,7 @@ export function PiePagina({
           </Col>
         </Row>
         <div className="footer__bottom">
-          <FirmaPie texto={firma} />
+          <small className="footer__signature">{firma}</small>
         </div>
       </Container>
     </footer>

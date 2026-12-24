@@ -1,5 +1,4 @@
 import { Nav } from 'react-bootstrap'
-import { EnlaceNavegacionPie } from '../atoms/EnlaceNavegacionPie'
 
 export function NavegacionPie({ elementos = [] }) {
   return (
@@ -7,11 +6,9 @@ export function NavegacionPie({ elementos = [] }) {
       <h2 className="footer__heading">Navegación</h2>
       <Nav className="footer__navigation">
         {elementos.map(({ destino, etiqueta }) => (
-          <EnlaceNavegacionPie
-            key={destino}
-            destino={destino}
-            etiqueta={etiqueta}
-          />
+          <Nav.Link key={destino} href={destino}>
+            {etiqueta}
+          </Nav.Link>
         ))}
       </Nav>
     </nav>
