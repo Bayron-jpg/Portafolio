@@ -15,19 +15,19 @@
 }
 
 :root[data-tema='claro'] {
-  --color-secundario: #176487;
-  --color-fondo: #dceef8;
-  --color-iluminacion: rgba(255, 255, 255, 0.58);
-  --color-texto: #183245;
-  --color-enlace-activo: #5a7281;
-  --color-hover-footer: #14566f;
-  --color-boton-copiar-texto: #183245;
-  --color-boton-copiar-borde: #176487;
+  --color-secundario: #28758f;
+  --color-fondo: #edf7fc;
+  --color-iluminacion: rgba(85, 186, 252, 0.18);
+  --color-texto: #263640;
+  --color-enlace-activo: #5b717a;
+  --color-hover-footer: #315f70;
+  --color-boton-copiar-texto: #263640;
+  --color-boton-copiar-borde: #28758f;
   --color-boton-copiar-texto-hover: #ffffff;
-  --color-boton-copiar-fondo-hover: #176487;
-  --color-superficie: rgba(255, 255, 255, 0.5);
-  --color-borde: rgba(24, 50, 69, 0.18);
-  --color-boton-hover: rgba(23, 100, 135, 0.12);
+  --color-boton-copiar-fondo-hover: #28758f;
+  --color-superficie: rgba(255, 255, 255, 0.76);
+  --color-borde: rgba(38, 70, 86, 0.14);
+  --color-boton-hover: rgba(85, 186, 252, 0.13);
 }
 
 body {
@@ -252,7 +252,7 @@ body {
 }
 
 :root[data-tema='claro'] .sobre-mi__hito--desarrollo {
-  --hito-acento: #267d8e;
+  --hito-acento: #2d7885;
 }
 
 .sobre-mi__hito--competencias {
@@ -260,11 +260,23 @@ body {
 }
 
 :root[data-tema='claro'] .sobre-mi__hito--competencias {
-  --hito-acento: #28715d;
+  --hito-acento: #527564;
+}
+
+:root[data-tema='claro'] .sobre-mi__hito--formacion {
+  --hito-acento: #735f8c;
+}
+
+:root[data-tema='claro'] .sobre-mi__hito--soporte {
+  --hito-acento: #4f7480;
 }
 
 .sobre-mi__hito--proyectos {
   --hito-acento: #b28ae8;
+}
+
+:root[data-tema='claro'] .sobre-mi__hito--proyectos {
+  --hito-acento: #77589a;
 }
 
 .sobre-mi__hito--certificaciones {
@@ -272,7 +284,7 @@ body {
 }
 
 :root[data-tema='claro'] .sobre-mi__hito--certificaciones {
-  --hito-acento: #9b6428;
+  --hito-acento: #8d6a3e;
 }
 
 .sobre-mi__marcador {
@@ -1015,6 +1027,12 @@ body {
   border-bottom: 1px solid var(--color-borde);
   background: var(--color-superficie);
   color: var(--color-texto);
+}
+
+:root[data-tema='claro'] .header {
+  background: rgba(237, 247, 252, 0.62);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
 
 .navegacion-extremos {
