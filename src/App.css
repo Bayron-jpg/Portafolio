@@ -76,7 +76,8 @@ body {
   transition:
     background-size 350ms ease,
     -webkit-text-stroke-color 350ms ease,
-    filter 350ms ease;
+    filter 350ms ease,
+    opacity 180ms linear;
 }
 
 .text-hover-effect {
@@ -109,14 +110,12 @@ body {
   transition:
     background-size 350ms ease,
     -webkit-text-stroke-color 350ms ease,
-    filter 350ms ease;
+    filter 350ms ease,
+    opacity 180ms linear;
 }
 
-.inicio-hero:has(.text-hover-effect:hover, .inicio-subtitulo:hover)
-  .text-hover-effect
-  span,
-.inicio-hero:has(.text-hover-effect:hover, .inicio-subtitulo:hover)
-  .inicio-subtitulo {
+.inicio-hero:hover .text-hover-effect span,
+.inicio-hero:hover .inicio-subtitulo {
   -webkit-text-stroke-color: transparent;
   background-size: 100% 100%;
   filter: drop-shadow(0 0 10px var(--color-boton-hover));
@@ -752,11 +751,22 @@ body {
   }
 }
 
-@media (hover: none) {
+@media (hover: none), (pointer: coarse) {
+  .text-hover-effect span {
+    font-weight: 900;
+  }
+
   .text-hover-effect span,
   .inicio-subtitulo {
-    -webkit-text-stroke-color: transparent;
-    background-size: 100% 100%;
+    -webkit-text-stroke-color: var(--color-secundario);
+    background-size: var(--avance-efecto, 0%) 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .text-hover-effect span,
+  .inicio-subtitulo {
+    transition: none;
   }
 }
 
