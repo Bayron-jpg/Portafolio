@@ -21,8 +21,6 @@ export const proyectosAcademicos = [
     descripcion: 'Página web Frontend para gestión de stock creada con React, Vite y BootStrap destinada a la tienda musical Sonido Vivo.',
     imagen: sonidovivo,
     github: 'https://github.com/Bayron-png/SonidoVivo',
-    descarga:
-      'https://github.com/Bayron-png/SonidoVivo/releases/download/V1.0/SonidoVivo.zip'
   },
   {
     id: 'proyecto-academico-3',
@@ -31,8 +29,6 @@ export const proyectosAcademicos = [
     descripcion: 'Sistema Backend de gestión para biblioteca universitaria. Basado en Java + Spring Boot, cuenta con 10 microservicios, API Gateway, documentación Swagger y pruebas unitarias.',
     imagen: biblioteca,
     github: 'https://github.com/Bayron-jpg/Gestor-De-Biblioteca',
-    descarga:
-      'https://github.com/Bayron-jpg/Gestor-De-Biblioteca/releases/download/V1.0/GestorDeBiblioteca.zip'
   },
 ]
 
@@ -41,7 +37,7 @@ export const proyectosIndividuales = [
     id: 'proyecto-individual-1',
     categoria: 'individual',
     titulo: 'AutoDocs',
-    descripcion: 'Aplicación de escritorio para crear plantillas de documentos Word académicos, convertir archivos Word a PDF y viceversa.',
+    descripcion: 'Aplicación de escritorio (Windows) para crear plantillas de documentos Word académicos, convertir archivos Word a PDF y viceversa.',
     imagen: autodocs,
     github: 'https://github.com/Bayron-jpg/AutoDocs',
     descarga:
