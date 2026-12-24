@@ -182,6 +182,359 @@ body {
   font-size: 0.85rem;
 }
 
+.sobre-mi {
+  scroll-margin-top: 1rem;
+  padding: 3rem 0 2rem;
+  color: var(--color-texto);
+}
+
+.sobre-mi__encabezado {
+  max-width: 42rem;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+
+.sobre-mi__sobretitulo {
+  margin: 0 0 0.35rem;
+  color: var(--color-enlace-activo);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.sobre-mi__titulo {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  letter-spacing: -0.035em;
+}
+
+.sobre-mi__introduccion {
+  margin: 0.75rem 0 0;
+  color: var(--color-enlace-activo);
+}
+
+.sobre-mi__linea-tiempo {
+  position: relative;
+  display: grid;
+  gap: 1.5rem;
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.sobre-mi__linea-tiempo::before {
+  position: absolute;
+  top: 1.5rem;
+  bottom: 1.5rem;
+  left: 1.25rem;
+  width: 2px;
+  background: var(--color-borde);
+  content: '';
+}
+
+.sobre-mi__hito {
+  --hito-acento: #a884d6;
+  position: relative;
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+}
+
+.sobre-mi__hito--soporte {
+  --hito-acento: #9298d0;
+}
+
+.sobre-mi__hito--desarrollo {
+  --hito-acento: #55b8c5;
+}
+
+:root[data-tema='claro'] .sobre-mi__hito--desarrollo {
+  --hito-acento: #267d8e;
+}
+
+.sobre-mi__hito--competencias {
+  --hito-acento: #71b99e;
+}
+
+:root[data-tema='claro'] .sobre-mi__hito--competencias {
+  --hito-acento: #28715d;
+}
+
+.sobre-mi__hito--proyectos {
+  --hito-acento: #b28ae8;
+}
+
+.sobre-mi__hito--certificaciones {
+  --hito-acento: #d3a76f;
+}
+
+:root[data-tema='claro'] .sobre-mi__hito--certificaciones {
+  --hito-acento: #9b6428;
+}
+
+.sobre-mi__marcador {
+  z-index: 1;
+  display: grid;
+  width: 2.5rem;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 2px solid var(--hito-acento);
+  border-radius: 50%;
+  color: var(--hito-acento);
+  background: var(--color-fondo);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.sobre-mi__hito--desarrollo .sobre-mi__marcador {
+  color: #0f0f0f;
+  background: var(--hito-acento);
+}
+
+:root[data-tema='claro'] .sobre-mi__hito--desarrollo .sobre-mi__marcador {
+  color: #ffffff;
+}
+
+.sobre-mi__tarjeta {
+  min-width: 0;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--color-borde);
+  border-left: 3px solid var(--hito-acento);
+  border-radius: 0.75rem;
+  background:
+    radial-gradient(
+      ellipse 70% 100% at 100% 0%,
+      var(--color-iluminacion),
+      transparent 100%
+    ),
+    var(--color-superficie);
+  box-shadow: 1px 3px 9px rgba(0, 0, 0, 0.1);
+}
+
+.sobre-mi__tarjeta-encabezado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 0.75rem;
+  margin-bottom: 0.65rem;
+}
+
+.sobre-mi__etiqueta {
+  color: var(--hito-acento);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.sobre-mi__hito-titulo {
+  margin: 0;
+  color: var(--color-texto);
+  font-size: 1.1rem;
+}
+
+.sobre-mi__descripcion {
+  margin: 0;
+  color: var(--color-enlace-activo);
+  line-height: 1.7;
+}
+
+.sobre-mi__detalle {
+  margin: 0.85rem 0 0;
+  color: var(--color-texto);
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+.sobre-mi__estudios {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sobre-mi__estudio {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.sobre-mi__estudio-periodo {
+  color: var(--color-enlace-activo);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.sobre-mi__estudio-nivel {
+  color: var(--color-enlace-activo);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.sobre-mi__estudio-institucion {
+  color: var(--color-texto);
+  font-size: 1rem;
+}
+
+.sobre-mi__experiencias {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sobre-mi__experiencia {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.sobre-mi__experiencia + .sobre-mi__experiencia {
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-borde);
+}
+
+.sobre-mi__experiencia-encabezado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+}
+
+.sobre-mi__experiencia-empresa {
+  color: var(--color-texto);
+  font-size: 0.9rem;
+}
+
+.sobre-mi__experiencia-periodo {
+  color: var(--color-enlace-activo);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.sobre-mi__experiencia-cargo {
+  position: relative;
+  margin: 0;
+  padding-left: 1.15rem;
+  color: var(--color-texto);
+  font-size: 1rem;
+}
+
+.sobre-mi__experiencia-cargo::before {
+  position: absolute;
+  top: 0.35rem;
+  left: 0;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: var(--hito-acento);
+  content: '';
+}
+
+.sobre-mi__experiencia-tareas {
+  display: grid;
+  gap: 0.2rem;
+  margin: 0.25rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--color-enlace-activo);
+  line-height: 1.5;
+}
+
+.sobre-mi__habilidades {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--color-enlace-activo);
+  line-height: 1.55;
+}
+
+.sobre-mi__habilidades li::marker {
+  color: var(--hito-acento);
+}
+
+.sobre-mi__tecnologias {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.sobre-mi__tecnologias-categoria {
+  margin: 0 0 0.45rem;
+  color: var(--color-texto);
+  font-size: 0.9rem;
+}
+
+.sobre-mi__tecnologias-lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sobre-mi__tecnologias-lista li {
+  padding: 0.3rem 0.65rem;
+  border: 1px solid var(--hito-acento);
+  border-radius: 999px;
+  color: var(--hito-acento);
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.sobre-mi__proyectos-lista {
+  display: grid;
+  gap: 0.85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sobre-mi__proyecto {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.sobre-mi__proyecto-titulo {
+  color: var(--hito-acento);
+}
+
+.sobre-mi__proyecto-descripcion {
+  color: var(--color-enlace-activo);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.sobre-mi__certificaciones {
+  display: grid;
+  gap: 0.85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sobre-mi__certificacion {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.sobre-mi__certificacion-entidad {
+  color: var(--color-texto);
+  font-size: 0.95rem;
+}
+
+.sobre-mi__certificacion-nombre {
+  color: var(--color-enlace-activo);
+  font-size: 0.9rem;
+}
+
 .proyectos {
   scroll-margin-top: 1rem;
   padding: 3rem 0 4rem;
@@ -593,6 +946,31 @@ body {
 }
 
 @media (max-width: 768px) {
+  .sobre-mi {
+    padding-top: 2.5rem;
+  }
+
+  .sobre-mi__linea-tiempo {
+    gap: 1rem;
+  }
+
+  .sobre-mi__hito {
+    grid-template-columns: 2rem minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .sobre-mi__linea-tiempo::before {
+    left: 1rem;
+  }
+
+  .sobre-mi__marcador {
+    width: 2rem;
+  }
+
+  .sobre-mi__tarjeta {
+    padding: 1rem;
+  }
+
   .capturas-carrusel__escenario {
     height: clamp(18rem, 70vw, 25rem);
   }
