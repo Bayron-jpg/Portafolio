@@ -50,10 +50,18 @@ Portafolio/
 │   └── workflows/
 │       └── deploy.yml
 ├── public/
+│   ├── icon.png
 │   └── icon.svg
 ├── src/
 │   ├── assets/
 │   │   └── banner-v1.jpg
+│   ├── componentes/
+│   │   └── organisms/
+│   │       └── Encabezado.jsx
+│   ├── pages/
+│   │   └── PaginaInicio.jsx
+│   ├── templates/
+│   │   └── PlantillaPrincipal.jsx
 │   ├── App.css
 │   ├── App.jsx
 │   ├── index.css
