@@ -68,6 +68,8 @@ Portafolio/
 │   │   └── PaginaInicio.jsx
 │   ├── templates/
 │   │   └── PlantillaPrincipal.jsx
+│   ├── hooks/
+│   │   └── useTema.jsx
 │   ├── utils/
 │   │   └── copiarTextoAlPortapapeles.js
 │   ├── App.css

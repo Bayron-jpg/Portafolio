@@ -16,7 +16,12 @@ export function BotonCopiarCorreo({ correo }) {
 
   return (
     <div className="footer__copy">
-      <Button variant="outline-light" size="sm" onClick={copiarCorreo}>
+      <Button
+        variant="outline-secondary"
+        className="footer__copy-button"
+        size="sm"
+        onClick={copiarCorreo}
+      >
         Copiar correo
       </Button>
       <span className="footer__status" aria-live="polite">

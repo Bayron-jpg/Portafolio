@@ -1,9 +1,11 @@
 import { useState } from 'react'
-import { Container, Nav, Navbar } from 'react-bootstrap'
+import { Button, Container, Nav, Navbar } from 'react-bootstrap'
 
 export function Encabezado({
   rutaIcono,
   elementosNavegacion = [],
+  modoClaro,
+  onAlternarTema,
 }) {
   const [destinoActivo, setDestinoActivo] = useState(null)
 
@@ -36,6 +38,15 @@ export function Encabezado({
             ))}
           </Nav>
         </Navbar.Collapse>
+        <Button
+          type="button"
+          className="header__theme-toggle"
+          onClick={onAlternarTema}
+          aria-label={`Cambiar a modo ${modoClaro ? 'oscuro' : 'claro'}`}
+          title={`Cambiar a modo ${modoClaro ? 'oscuro' : 'claro'}`}
+        >
+          <span aria-hidden="true">{modoClaro ? '☾' : '☼'}</span>
+        </Button>
       </Container>
     </Navbar>
   )

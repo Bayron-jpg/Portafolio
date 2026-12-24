@@ -3,6 +3,33 @@
   --color-secundario: #4b3660;
   --color-fondo: #0f0f0f;
   --color-iluminacion: rgba(49, 18, 205, 0.22);
+  --color-texto: #ffffff;
+  --color-enlace-activo: #b8b8b8;
+  --color-hover-footer: #c9b8dc;
+  --color-boton-copiar-texto: #ffffff;
+  --color-boton-copiar-borde: rgba(255, 255, 255, 0.7);
+  --color-boton-copiar-texto-hover: #ffffff;
+  --color-boton-copiar-fondo-hover: #4b3660;
+  --color-superficie: rgba(15, 15, 15, 0.35);
+  --color-borde: rgba(255, 255, 255, 0.16);
+  --color-boton-hover: rgba(255, 255, 255, 0.12);
+}
+
+:root[data-tema='claro'] {
+  --color-primario: transparent;
+  --color-secundario: #176487;
+  --color-fondo: #dceef8;
+  --color-iluminacion: rgba(255, 255, 255, 0.58);
+  --color-texto: #183245;
+  --color-enlace-activo: #5a7281;
+  --color-hover-footer: #14566f;
+  --color-boton-copiar-texto: #183245;
+  --color-boton-copiar-borde: #176487;
+  --color-boton-copiar-texto-hover: #ffffff;
+  --color-boton-copiar-fondo-hover: #176487;
+  --color-superficie: rgba(255, 255, 255, 0.5);
+  --color-borde: rgba(24, 50, 69, 0.18);
+  --color-boton-hover: rgba(23, 100, 135, 0.12);
 }
 
 body {
@@ -24,7 +51,7 @@ body {
   min-height: 72px;
   border-bottom: 1px solid transparent;
   background: var(--color-primario);
-  color: #ffffff;
+  color: var(--color-texto);
 }
 
 .header__container {
@@ -57,12 +84,12 @@ body {
 }
 
 .header__nav .nav-link {
-  color: #ffffff;
+  color: var(--color-texto);
   transition: color 0.2s ease;
 }
 
 .header__nav {
-  border: 1px solid rgba(255, 255, 255, 0.55);
+  border: 1px solid var(--color-borde);
   border-radius: 999px;
   padding: 2px 10px;
 }
@@ -73,16 +100,39 @@ body {
 }
 
 .header__nav .nav-link.active {
-  color: #b8b8b8;
+  color: var(--color-enlace-activo);
 }
 
 .header__nav .nav-link:focus-visible,
 .header__brand:focus-visible,
 .header__icon:focus-visible,
-.header .navbar-toggler:focus-visible {
+.header .navbar-toggler:focus-visible,
+.header__theme-toggle:focus-visible {
   outline: 2px solid var(--color-secundario);
   outline-offset: 4px;
   border-radius: 4px;
+}
+
+.header__theme-toggle {
+  display: grid;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  margin-left: 12px;
+  padding: 0;
+  border: 1px solid var(--color-borde);
+  border-radius: 50%;
+  color: var(--color-texto);
+  background: transparent;
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.header__theme-toggle:hover {
+  color: var(--color-secundario);
+  border-color: var(--color-secundario);
+  background: var(--color-boton-hover);
 }
 
 @media (max-width: 768px) {
@@ -107,6 +157,17 @@ body {
 
   .header .navbar-toggler {
     z-index: 1;
+    order: 0;
+    margin-left: auto;
+  }
+
+  .header__theme-toggle {
+    order: 0;
+    margin-left: 0.5rem;
+  }
+
+  .header .navbar-collapse {
+    order: 1;
   }
 
   .header__nav {
@@ -125,9 +186,9 @@ body {
 .footer {
   margin-top: auto;
   padding: 3rem 0 1.5rem;
-  color: #ffffff;
-  border-top: 1px solid rgba(255, 255, 255, 0.16);
-  background: rgba(15, 15, 15, 0.35);
+  color: var(--color-texto);
+  border-top: 1px solid var(--color-borde);
+  background: var(--color-superficie);
 }
 
 .footer__heading {
@@ -154,7 +215,7 @@ body {
 
 .footer__email > a:hover,
 .footer__navigation .nav-link:hover {
-  color: #c9b8dc;
+  color: var(--color-hover-footer);
 }
 
 .footer__copy {
@@ -162,6 +223,18 @@ body {
   flex-direction: column;
   align-items: flex-start;
   gap: 0.25rem;
+}
+
+.footer__copy-button.btn {
+  color: var(--color-boton-copiar-texto);
+  border-color: var(--color-boton-copiar-borde);
+  background: transparent;
+}
+
+.footer__copy-button.btn:hover {
+  color: var(--color-boton-copiar-texto-hover);
+  border-color: var(--color-boton-copiar-fondo-hover);
+  background: var(--color-boton-copiar-fondo-hover);
 }
 
 .footer__status {
@@ -176,7 +249,7 @@ body {
 .footer__navigation .nav-link {
   width: fit-content;
   padding: 0.25rem 0;
-  color: #ffffff;
+  color: var(--color-texto);
 }
 
 .footer__bottom {
@@ -184,9 +257,10 @@ body {
   justify-content: center;
   margin-top: 2rem;
   padding-top: 1rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  border-top: 1px solid var(--color-borde);
 }
 
 .footer__signature {
-  color: rgba(255, 255, 255, 0.72);
+  color: var(--color-texto);
+  opacity: 0.72;
 }
