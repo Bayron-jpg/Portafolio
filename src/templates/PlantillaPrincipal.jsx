@@ -1,8 +1,9 @@
-export function PlantillaPrincipal({ encabezado, children }) {
+export function PlantillaPrincipal({ encabezado, children, footer }) {
   return (
     <>
       {encabezado}
       <main>{children}</main>
+      {footer}
     </>
   )
 }

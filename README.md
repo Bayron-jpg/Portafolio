@@ -55,9 +55,16 @@ Portafolio/
 ├── src/
 │   ├── assets/
 │   │   └── banner-v1.jpg
-│   ├── componentes/
-│   │   └── organisms/
-│   │       └── Encabezado.jsx
+│   ├── atoms/
+│   │   ├── BotonCopiarCorreo.jsx
+│   │   ├── EnlaceNavegacionPie.jsx
+│   │   └── FirmaPie.jsx
+│   ├── molecules/
+│   │   ├── DatosContacto.jsx
+│   │   └── NavegacionPie.jsx
+│   ├── organisms/
+│   │   ├── Encabezado.jsx
+│   │   └── PiePagina.jsx
 │   ├── pages/
 │   │   └── PaginaInicio.jsx
 │   ├── templates/

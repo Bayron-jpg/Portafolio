@@ -3,13 +3,12 @@ import { Container, Nav, Navbar } from 'react-bootstrap'
 
 export function Encabezado({
   rutaIcono,
-  nombreMarca,
   elementosNavegacion = [],
 }) {
   const [destinoActivo, setDestinoActivo] = useState(null)
 
   return (
-    <Navbar expand="md" className="header">
+    <Navbar id="inicio" expand="md" className="header">
       <Container className="header__container">
         <Navbar.Brand
           href="#inicio"
