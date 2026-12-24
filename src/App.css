@@ -367,6 +367,10 @@ body {
   object-fit: contain;
 }
 
+.capturas-carrusel__tarjeta {
+  cursor: zoom-in;
+}
+
 .capturas-carrusel__tarjeta--actual {
   z-index: 3;
   transform: translate(-50%, -50%);
@@ -444,6 +448,43 @@ body {
   margin: 0.75rem 0 0;
   color: var(--color-enlace-activo);
   text-align: center;
+}
+
+.capturas-modal .modal-content {
+  color: var(--color-texto);
+  border-color: var(--color-borde);
+  background: var(--color-fondo);
+}
+
+.capturas-modal .modal-header {
+  border-color: var(--color-borde);
+}
+
+.capturas-modal .btn-close {
+  filter: invert(1);
+}
+
+:root[data-tema='claro'] .capturas-modal .btn-close {
+  filter: none;
+}
+
+.capturas-modal .modal-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.capturas-modal__grupo {
+  align-self: flex-start;
+  margin-bottom: 0.75rem;
+  color: var(--color-enlace-activo);
+}
+
+.capturas-modal__imagen {
+  display: block;
+  max-width: 100%;
+  max-height: calc(100vh - 10rem);
+  object-fit: contain;
 }
 
 .detalle-proyecto__sin-capturas {

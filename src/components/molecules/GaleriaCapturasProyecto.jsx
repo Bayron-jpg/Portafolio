@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Modal } from 'react-bootstrap'
 
 export function GaleriaCapturasProyecto({
   titulo,
@@ -6,6 +7,7 @@ export function GaleriaCapturasProyecto({
   capturasAdicionales = [],
 }) {
   const [indiceActual, setIndiceActual] = useState(0)
+  const [mostrarAmpliada, setMostrarAmpliada] = useState(false)
   const capturasVisibles = capturasAdicionales
   const totalCapturas = capturasVisibles.length
   const capturaActual = capturasVisibles[indiceActual]
@@ -76,11 +78,12 @@ export function GaleriaCapturasProyecto({
                     key={captura.titulo}
                     type="button"
                     className={`capturas-carrusel__tarjeta capturas-carrusel__tarjeta--${posicion}`}
-                    onClick={() =>
+                    onClick={() => {
                       setIndiceActual(capturasVisibles.indexOf(captura))
-                    }
-                    aria-label={`Mostrar captura: ${captura.titulo}`}
-                    aria-pressed={posicion === 'actual'}
+                      setMostrarAmpliada(true)
+                    }}
+                    aria-label={`Ampliar captura: ${captura.titulo}`}
+                    aria-haspopup="dialog"
                   >
                     <img
                       src={captura.imagen}
@@ -128,6 +131,32 @@ export function GaleriaCapturasProyecto({
           </p>
         )}
       </section>
+      {capturaActual && (
+        <Modal
+          show={mostrarAmpliada}
+          onHide={() => setMostrarAmpliada(false)}
+          centered
+          size="xl"
+          className="capturas-modal"
+          aria-labelledby="captura-ampliada-titulo"
+        >
+          <Modal.Header closeButton>
+            <Modal.Title id="captura-ampliada-titulo">
+              {capturaActual.titulo}
+            </Modal.Title>
+          </Modal.Header>
+          <Modal.Body>
+            <p className="capturas-modal__grupo">
+              {capturaActual.grupo || 'Capturas adicionales'}
+            </p>
+            <img
+              className="capturas-modal__imagen"
+              src={capturaActual.imagen}
+              alt={`${capturaActual.titulo} de ${titulo}`}
+            />
+          </Modal.Body>
+        </Modal>
+      )}
     </>
   )
 }
