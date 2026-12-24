@@ -4,8 +4,8 @@ export const proyectos = [
   {
     id: 'proyecto-academico-1',
     categoria: 'academico',
-    titulo: 'Proyecto académico 1',
-    descripcion: 'Añade aquí una breve descripción de este proyecto académico.',
+    titulo: 'App Kaiju',
+    descripcion: 'App Android para gestión de inventario, catálogo y acceso por roles, con escáner QR/barras, alertas de stock y arquitectura híbrida (Room + API REST).',
     imagen: null,
     capturaPrincipal: null,
     capturasAdicionales: [],
@@ -13,8 +13,8 @@ export const proyectos = [
   {
     id: 'proyecto-academico-2',
     categoria: 'academico',
-    titulo: 'Proyecto académico 2',
-    descripcion: 'Añade aquí una breve descripción de este proyecto académico.',
+    titulo: 'Sonido Vivo',
+    descripcion: 'Página web Frontend para gestión de stock creada con React, Vite y BootStrap destinada a la tienda musical Sonido Vivo.',
     imagen: null,
     capturaPrincipal: null,
     capturasAdicionales: [],
@@ -22,8 +22,8 @@ export const proyectos = [
   {
     id: 'proyecto-academico-3',
     categoria: 'academico',
-    titulo: 'Proyecto académico 3',
-    descripcion: 'Añade aquí una breve descripción de este proyecto académico.',
+    titulo: 'Gestor de biblioteca',
+    descripcion: 'Sistema Backend de gestión para biblioteca universitaria basado en Java + Spring Boot.',
     imagen: null,
     capturaPrincipal: null,
     capturasAdicionales: [],
