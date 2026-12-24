@@ -2,14 +2,13 @@ import { BotonNavegacionExtremos } from '../components/atoms/BotonNavegacionExtr
 import { Encabezado } from '../components/organisms/Encabezado'
 import { PiePagina } from '../components/organisms/PiePagina'
 
-const elementosNavegacion = [
-  { destino: '#inicio', etiqueta: 'Inicio' },
-  { destino: '#sobre-mi', etiqueta: 'Sobre mí' },
-  { destino: '#proyectos', etiqueta: 'Proyectos' },
-  { destino: '#contacto', etiqueta: 'Contacto' },
-]
-
-export function PlantillaPrincipal({ children, modoClaro, onAlternarTema }) {
+export function PlantillaPrincipal({
+  children,
+  modoClaro,
+  onAlternarTema,
+  perfil,
+  elementosNavegacion,
+}) {
   const rutaIcono = `${import.meta.env.BASE_URL}icon.png`
 
   return (
@@ -22,12 +21,8 @@ export function PlantillaPrincipal({ children, modoClaro, onAlternarTema }) {
       />
       <main>{children}</main>
       <PiePagina
-        nombre="Bayron Urrutia Flores"
-        ubicacion="El Bosque, Región Metropolitana"
-        telefono="+56 9 6548 5519"
-        correo="bayron221906@gmail.com"
+        perfil={perfil}
         elementosNavegacion={elementosNavegacion}
-        firma="© 2026 Bayron Urrutia"
       />
       <BotonNavegacionExtremos />
     </>

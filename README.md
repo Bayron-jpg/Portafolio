@@ -78,17 +78,23 @@ Portafolio/
 │   │   │   ├── DetalleProyecto.jsx
 │   │   │   ├── Encabezado.jsx
 │   │   │   ├── PiePagina.jsx
+│   │   │   ├── PresentacionInicio.jsx
 │   │   │   └── SeccionProyectos.jsx
 │   ├── data/
 │   │   ├── capturas.js
+│   │   ├── navegacion.js
+│   │   ├── perfil.js
 │   │   └── proyectos.js
 │   ├── hooks/
+│   │   ├── useRutaHash.jsx
 │   │   └── useTema.jsx
 │   ├── pages/
 │   │   ├── PaginaDetalleProyecto.jsx
 │   │   └── PaginaInicio.jsx
 │   ├── templates/
 │   │   └── PlantillaPrincipal.jsx
+│   ├── services/
+│   │   └── obtenerProyectoPorId.js
 │   ├── utils/
 │   │   └── copiarTextoAlPortapapeles.js
 │   ├── App.css

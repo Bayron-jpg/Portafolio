@@ -127,6 +127,61 @@ body {
   }
 }
 
+.presentacion-inicio {
+  padding: clamp(2.5rem, 6vw, 4.5rem) 0 1rem;
+  color: var(--color-texto);
+}
+
+.presentacion-inicio__contenido {
+  max-width: 48rem;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  overflow: hidden;
+  border: 1px solid var(--color-borde);
+  border-radius: 1.25rem;
+  background:
+    radial-gradient(
+      ellipse 70% 100% at 100% 0%,
+      var(--color-iluminacion),
+      transparent 100%
+    ),
+    linear-gradient(135deg, var(--color-superficie), var(--color-fondo));
+}
+
+.presentacion-inicio__saludo {
+  margin: 0 0 0.4rem;
+  color: var(--color-enlace-activo);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.presentacion-inicio__titulo {
+  margin: 0;
+  font-size: clamp(2.25rem, 7vw, 4.5rem);
+  font-weight: 750;
+  letter-spacing: -0.05em;
+  line-height: 1.05;
+}
+
+.presentacion-inicio__rol {
+  margin: 0.75rem 0;
+  color: var(--color-enlace-activo);
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+}
+
+.presentacion-inicio__correo {
+  margin: 0;
+  color: var(--color-hover-footer);
+  font-weight: 600;
+}
+
+.presentacion-inicio__ubicacion {
+  margin: 0.35rem 0 0;
+  color: var(--color-enlace-activo);
+  font-size: 0.85rem;
+}
+
 .proyectos {
   scroll-margin-top: 1rem;
   padding: 3rem 0 4rem;
@@ -230,6 +285,13 @@ body {
 .proyecto-card .proyecto-card__detalle.card-link,
 .proyecto-card .proyecto-card__detalle.card-link:hover {
   color: #ffffff;
+}
+
+:root[data-tema='claro'] .proyecto-card .proyecto-card__detalle.card-link,
+:root[data-tema='claro']
+  .proyecto-card
+  .proyecto-card__detalle.card-link:hover {
+  color: #000000;
 }
 
 .proyecto-card__enlace,
