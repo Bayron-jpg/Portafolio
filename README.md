@@ -54,32 +54,41 @@ Portafolio/
 │   └── icon.svg
 ├── src/
 │   ├── assets/
-│   │   └── banner-v1.jpg
+│   │   ├── banner-v1.jpg
+│   │   └── proyectos/
+│   │       ├── autodocs.png
+│   │       ├── biblioteca.png
+│   │       ├── kaiju.jpg
+│   │       └── sonidovivo.png
 │   ├── components/
 │   │   ├── atoms/
 │   │   │   ├── BotonCopiarCorreo.jsx
+│   │   │   ├── BotonControlCarrusel.jsx
 │   │   │   └── BotonNavegacionExtremos.jsx
 │   │   ├── molecules/
+│   │   │   ├── CapturaPrincipalProyecto.jsx
 │   │   │   ├── DatosContacto.jsx
+│   │   │   ├── EnlacesRedesSociales.jsx
 │   │   │   ├── GaleriaCapturasProyecto.jsx
+│   │   │   ├── ModalCapturaProyecto.jsx
 │   │   │   ├── NavegacionPie.jsx
 │   │   │   └── TarjetaProyecto.jsx
 │   │   ├── organisms/
+│   │   │   ├── AnimacionBienvenida.jsx
 │   │   │   ├── DetalleProyecto.jsx
 │   │   │   ├── Encabezado.jsx
 │   │   │   ├── PiePagina.jsx
 │   │   │   └── SeccionProyectos.jsx
-│   │   └── ui/
-│   │       └── text-hover-effect.jsx
 │   ├── data/
+│   │   ├── capturas.js
 │   │   └── proyectos.js
+│   ├── hooks/
+│   │   └── useTema.jsx
 │   ├── pages/
 │   │   ├── PaginaDetalleProyecto.jsx
 │   │   └── PaginaInicio.jsx
 │   ├── templates/
 │   │   └── PlantillaPrincipal.jsx
-│   ├── hooks/
-│   │   └── useTema.jsx
 │   ├── utils/
 │   │   └── copiarTextoAlPortapapeles.js
 │   ├── App.css

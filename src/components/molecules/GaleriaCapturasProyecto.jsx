@@ -1,5 +1,7 @@
 import { useState } from 'react'
-import { Modal } from 'react-bootstrap'
+import { BotonControlCarrusel } from '../atoms/BotonControlCarrusel'
+import { CapturaPrincipalProyecto } from './CapturaPrincipalProyecto'
+import { ModalCapturaProyecto } from './ModalCapturaProyecto'
 
 export function GaleriaCapturasProyecto({
   titulo,
@@ -45,18 +47,10 @@ export function GaleriaCapturasProyecto({
 
   return (
     <>
-      <figure className="detalle-proyecto__captura-principal">
-        {capturaPrincipal ? (
-          <img
-            src={capturaPrincipal}
-            alt={`Captura principal de ${titulo}`}
-          />
-        ) : (
-          <div className="detalle-proyecto__captura-vacia">
-            Captura principal pendiente
-          </div>
-        )}
-      </figure>
+      <CapturaPrincipalProyecto
+        titulo={titulo}
+        imagen={capturaPrincipal}
+      />
 
       <section
         className="detalle-proyecto__adicionales"
@@ -101,22 +95,14 @@ export function GaleriaCapturasProyecto({
                 ))}
                 {totalCapturas > 1 && (
                   <>
-                    <button
-                      type="button"
-                      className="capturas-carrusel__control capturas-carrusel__control--anterior"
+                    <BotonControlCarrusel
+                      direccion="anterior"
                       onClick={() => moverCarrusel(-1)}
-                      aria-label="Captura anterior"
-                    >
-                      ‹
-                    </button>
-                    <button
-                      type="button"
-                      className="capturas-carrusel__control capturas-carrusel__control--siguiente"
+                    />
+                    <BotonControlCarrusel
+                      direccion="siguiente"
                       onClick={() => moverCarrusel(1)}
-                      aria-label="Captura siguiente"
-                    >
-                      ›
-                    </button>
+                    />
                   </>
                 )}
               </div>
@@ -132,31 +118,12 @@ export function GaleriaCapturasProyecto({
         )}
       </section>
       {capturaActual && (
-        <Modal
+        <ModalCapturaProyecto
           show={mostrarAmpliada}
           onHide={() => setMostrarAmpliada(false)}
-          centered
-          size="xl"
-          animation={false}
-          className="capturas-modal"
-          aria-labelledby="captura-ampliada-titulo"
-        >
-          <Modal.Header closeButton>
-            <Modal.Title id="captura-ampliada-titulo">
-              {capturaActual.titulo}
-            </Modal.Title>
-          </Modal.Header>
-          <Modal.Body>
-            <p className="capturas-modal__grupo">
-              {capturaActual.grupo || 'Capturas adicionales'}
-            </p>
-            <img
-              className="capturas-modal__imagen"
-              src={capturaActual.imagen}
-              alt={`${capturaActual.titulo} de ${titulo}`}
-            />
-          </Modal.Body>
-        </Modal>
+          captura={capturaActual}
+          tituloProyecto={titulo}
+        />
       )}
     </>
   )
