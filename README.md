@@ -57,7 +57,8 @@ Portafolio/
 │   │   └── banner-v1.jpg
 │   ├── components/
 │   │   ├── atoms/
-│   │   │   └── BotonCopiarCorreo.jsx
+│   │   │   ├── BotonCopiarCorreo.jsx
+│   │   │   └── BotonNavegacionExtremos.jsx
 │   │   ├── molecules/
 │   │   │   ├── DatosContacto.jsx
 │   │   │   ├── GaleriaCapturasProyecto.jsx

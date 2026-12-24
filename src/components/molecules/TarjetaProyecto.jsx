@@ -8,6 +8,7 @@ export function TarjetaProyecto({ proyecto }) {
     tecnologias = [],
     enlace,
     descarga,
+    github,
     id,
   } = proyecto
 
@@ -47,7 +48,7 @@ export function TarjetaProyecto({ proyecto }) {
           </ul>
         )}
       </Card.Body>
-      {(id || enlace || descarga) && (
+      {(enlace || descarga || github) && (
         <Card.Footer className="d-flex align-items-center gap-3">
           {enlace && (
             <Card.Link href={enlace} className="proyecto-card__enlace">
@@ -57,6 +58,16 @@ export function TarjetaProyecto({ proyecto }) {
           {descarga && (
             <Button href={descarga} className="proyecto-card__download">
               Descargar
+            </Button>
+          )}
+          {github && (
+            <Button
+              href={github}
+              target="_blank"
+              rel="noreferrer"
+              className="boton-github"
+            >
+              Ver en GitHub
             </Button>
           )}
         </Card.Footer>

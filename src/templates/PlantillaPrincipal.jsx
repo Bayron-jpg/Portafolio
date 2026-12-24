@@ -1,3 +1,4 @@
+import { BotonNavegacionExtremos } from '../components/atoms/BotonNavegacionExtremos'
 import { Encabezado } from '../components/organisms/Encabezado'
 import { PiePagina } from '../components/organisms/PiePagina'
 
@@ -27,6 +28,7 @@ export function PlantillaPrincipal({ children, modoClaro, onAlternarTema }) {
         elementosNavegacion={elementosNavegacion}
         firma="© 2026 Bayron Urrutia"
       />
+      <BotonNavegacionExtremos />
     </>
   )
 }

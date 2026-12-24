@@ -8,6 +8,7 @@ export function DetalleProyecto({ proyecto }) {
     capturasAdicionales = [],
     descripcion,
     descarga,
+    github,
     enlace,
     tecnologias = [],
     titulo,
@@ -21,7 +22,7 @@ export function DetalleProyecto({ proyecto }) {
           variant="outline-secondary"
           className="detalle-proyecto__volver"
         >
-          Volver a proyectos
+          ← Volver a proyectos
         </Button>
         <header className="detalle-proyecto__encabezado">
           <p className="detalle-proyecto__categoria">
@@ -39,7 +40,7 @@ export function DetalleProyecto({ proyecto }) {
           capturasAdicionales={capturasAdicionales}
         />
 
-        {(tecnologias.length > 0 || enlace || descarga) && (
+        {(tecnologias.length > 0 || enlace || descarga || github) && (
           <div className="detalle-proyecto__acciones">
             {tecnologias.length > 0 && (
               <ul
@@ -59,6 +60,16 @@ export function DetalleProyecto({ proyecto }) {
             {descarga && (
               <Button href={descarga} className="proyecto-card__download">
                 Descargar
+              </Button>
+            )}
+            {github && (
+              <Button
+                href={github}
+                target="_blank"
+                rel="noreferrer"
+                className="boton-github"
+              >
+                Ver en GitHub
               </Button>
             )}
           </div>
