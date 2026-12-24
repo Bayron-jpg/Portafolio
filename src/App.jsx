@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 import { proyectos } from './data/proyectos'
+import { capturas } from './data/capturas'
 import { PaginaInicio } from './pages/PaginaInicio'
 import { PaginaDetalleProyecto } from './pages/PaginaDetalleProyecto'
 import { useTema } from './hooks/useTema.jsx'
@@ -53,7 +54,17 @@ function App() {
     return () => window.cancelAnimationFrame(frame)
   }, [ruta])
 
-  const proyecto = proyectos.find(({ id }) => id === proyectoId)
+  const proyectoBase = proyectos.find(({ id }) => id === proyectoId)
+  const proyectoCapturas = capturas.find(
+    ({ proyectoId: idCaptura }) => idCaptura === proyectoId,
+  )
+  const proyecto = proyectoBase
+    ? {
+        ...proyectoBase,
+        capturaPrincipal: proyectoCapturas?.capturaPrincipal,
+        capturasAdicionales: proyectoCapturas?.capturasAdicionales ?? [],
+      }
+    : null
 
   if (proyecto) {
     return (

@@ -6,15 +6,20 @@ const categorias = [
   { id: 'academico', titulo: 'Proyectos académicos' },
 ]
 
-export function SeccionProyectos({ proyectos = [] }) {
-  const grupos = categorias
-    .map((categoria) => ({
-      ...categoria,
-      proyectos: proyectos.filter(
-        (proyecto) => proyecto.categoria === categoria.id,
-      ),
-    }))
-    .filter((grupo) => grupo.proyectos.length > 0)
+export function SeccionProyectos({
+  proyectosAcademicos = [],
+  proyectosIndividuales = [],
+}) {
+  const grupos = [
+    {
+      ...categorias[0],
+      proyectos: proyectosIndividuales,
+    },
+    {
+      ...categorias[1],
+      proyectos: proyectosAcademicos,
+    },
+  ].filter((grupo) => grupo.proyectos.length > 0)
 
   return (
     <section
@@ -33,12 +38,17 @@ export function SeccionProyectos({ proyectos = [] }) {
               className="proyectos__grupo"
               aria-labelledby={`proyectos-${grupo.id}`}
             >
-              <h3
-                id={`proyectos-${grupo.id}`}
-                className="proyectos__grupo-titulo"
-              >
-                {grupo.titulo}
-              </h3>
+              <div className="proyectos__grupo-encabezado">
+                <h3
+                  id={`proyectos-${grupo.id}`}
+                  className="proyectos__grupo-titulo"
+                >
+                  {grupo.titulo}
+                </h3>
+                {grupo.id === 'academico' && (
+                  <p className="proyectos__grupo-nota">Datos simulados</p>
+                )}
+              </div>
               <Row className="g-4">
                 {grupo.proyectos.map((proyecto) => (
                   <Col key={proyecto.id} xs={12} md={6} lg={4}>
