@@ -811,7 +811,7 @@ body {
   gap: 0.3rem;
 }
 
-.footer__email-address > a {
+.footer__email-address > span {
   overflow-wrap: anywhere;
 }
 
@@ -847,7 +847,6 @@ body {
   background: var(--color-boton-hover);
 }
 
-.footer__email-address > a:hover,
 .footer__navigation .nav-link:hover {
   color: var(--color-hover-footer);
 }

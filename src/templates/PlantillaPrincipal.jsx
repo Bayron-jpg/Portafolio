@@ -24,6 +24,7 @@ export function PlantillaPrincipal({ children, modoClaro, onAlternarTema }) {
       <PiePagina
         nombre="Bayron Urrutia Flores"
         ubicacion="El Bosque, Región Metropolitana"
+        telefono="+56 9 6548 5519"
         correo="bayron221906@gmail.com"
         elementosNavegacion={elementosNavegacion}
         firma="© 2026 Bayron Urrutia"

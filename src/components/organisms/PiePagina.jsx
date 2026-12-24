@@ -5,6 +5,7 @@ import { NavegacionPie } from '../molecules/NavegacionPie'
 export function PiePagina({
   nombre,
   ubicacion,
+  telefono,
   correo,
   elementosNavegacion,
   firma,
@@ -17,6 +18,7 @@ export function PiePagina({
             <DatosContacto
               nombre={nombre}
               ubicacion={ubicacion}
+              telefono={telefono}
               correo={correo}
             />
           </Col>
