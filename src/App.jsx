@@ -1,7 +1,8 @@
-import { useEffect, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import './App.css'
 import { proyectos } from './data/proyectos'
 import { capturas } from './data/capturas'
+import { AnimacionBienvenida } from './components/organisms/AnimacionBienvenida'
 import { PaginaInicio } from './pages/PaginaInicio'
 import { PaginaDetalleProyecto } from './pages/PaginaDetalleProyecto'
 import { useTema } from './hooks/useTema.jsx'
@@ -19,6 +20,13 @@ function App() {
   const [proyectoId, setProyectoId] = useState(() =>
     obtenerIdProyecto(window.location.hash),
   )
+  const [animacionCompletada, setAnimacionCompletada] = useState(() =>
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+  )
+
+  const completarAnimacion = useCallback(() => {
+    setAnimacionCompletada(true)
+  }, [])
 
   useEffect(() => {
     const actualizarRuta = () => {
@@ -39,6 +47,8 @@ function App() {
   }, [])
 
   useEffect(() => {
+    if (!animacionCompletada) return
+
     if (ruta.startsWith('#proyecto/')) {
       window.scrollTo(0, 0)
       return
@@ -52,7 +62,7 @@ function App() {
     })
 
     return () => window.cancelAnimationFrame(frame)
-  }, [ruta])
+  }, [animacionCompletada, ruta])
 
   const proyectoBase = proyectos.find(({ id }) => id === proyectoId)
   const proyectoCapturas = capturas.find(
@@ -65,6 +75,10 @@ function App() {
         capturasAdicionales: proyectoCapturas?.capturasAdicionales ?? [],
       }
     : null
+
+  if (!animacionCompletada) {
+    return <AnimacionBienvenida onCompletar={completarAnimacion} />
+  }
 
   if (proyecto) {
     return (
