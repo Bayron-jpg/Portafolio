@@ -23,9 +23,9 @@ export function PaginaInicio({ modoClaro, onAlternarTema }) {
       }
       footer={
         <PiePagina
-          nombre="Nombre: Bayron Urrutia Flores"
-          ubicacion="Ubicación: El Bosque, Región Metropolitana"
-          correo="Correo: bayron221906@gmail.com"
+          nombre="Bayron Urrutia Flores"
+          ubicacion="El Bosque, Región Metropolitana"
+          correo="bayron221906@gmail.com"
           elementosNavegacion={elementosNavegacion}
           firma="© 2026 Bayron Urrutia"
         />
