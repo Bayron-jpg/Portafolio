@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Modal } from 'react-bootstrap'
+import { Button, Modal } from 'react-bootstrap'
 
 export function GaleriaCapturasProyecto({
   titulo,
@@ -155,6 +155,27 @@ export function GaleriaCapturasProyecto({
               alt={`${capturaActual.titulo} de ${titulo}`}
             />
           </Modal.Body>
+          {totalCapturas > 1 && (
+            <Modal.Footer className="capturas-modal__controles">
+              <Button
+                variant="outline-secondary"
+                onClick={() => moverCarrusel(-1)}
+                aria-label="Ver captura anterior"
+              >
+                Anterior
+              </Button>
+              <span aria-live="polite">
+                {indiceActual + 1} / {totalCapturas}
+              </span>
+              <Button
+                variant="outline-secondary"
+                onClick={() => moverCarrusel(1)}
+                aria-label="Ver captura siguiente"
+              >
+                Siguiente
+              </Button>
+            </Modal.Footer>
+          )}
         </Modal>
       )}
     </>
