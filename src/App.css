@@ -119,6 +119,99 @@ body {
   filter: drop-shadow(0 0 10px var(--color-boton-hover));
 }
 
+.proyectos {
+  scroll-margin-top: 1rem;
+  padding: 3rem 0 4rem;
+  border-top: 1px solid var(--color-borde);
+  color: var(--color-texto);
+}
+
+.proyectos__titulo {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.proyectos__grupo + .proyectos__grupo {
+  margin-top: 2.5rem;
+}
+
+.proyectos__grupo-titulo {
+  margin-bottom: 1.25rem;
+  color: var(--color-texto);
+  font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+}
+
+.proyectos__vacio {
+  margin: 0;
+  color: var(--color-enlace-activo);
+  text-align: center;
+}
+
+.proyecto-card {
+  overflow: hidden;
+  border-color: var(--color-borde);
+  border-radius: 1rem;
+  color: var(--color-texto);
+  background: var(--color-superficie);
+  transition:
+    transform 200ms ease,
+    border-color 200ms ease;
+}
+
+.proyecto-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-secundario);
+}
+
+.proyecto-card__preview {
+  display: grid;
+  min-height: 160px;
+  place-items: center;
+  color: var(--color-enlace-activo);
+  background: linear-gradient(
+    135deg,
+    var(--color-superficie),
+    var(--color-boton-hover)
+  );
+  font-size: 0.875rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.proyecto-card .card-title {
+  color: var(--color-texto);
+}
+
+.proyecto-card .card-text {
+  color: var(--color-enlace-activo);
+}
+
+.proyecto-card .card-footer {
+  border-color: var(--color-borde);
+  background: transparent;
+}
+
+.proyecto-card .card-link {
+  color: var(--color-secundario);
+}
+
+.proyecto-card__tecnologias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.proyecto-card__tecnologias li {
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--color-borde);
+  border-radius: 999px;
+  color: var(--color-enlace-activo);
+  font-size: 0.8rem;
+}
+
 .header {
   min-height: 72px;
   border-bottom: 1px solid transparent;

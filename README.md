@@ -60,12 +60,16 @@ Portafolio/
 │   │   │   └── BotonCopiarCorreo.jsx
 │   │   ├── molecules/
 │   │   │   ├── DatosContacto.jsx
-│   │   │   └── NavegacionPie.jsx
+│   │   │   ├── NavegacionPie.jsx
+│   │   │   └── TarjetaProyecto.jsx
 │   │   ├── organisms/
-│   │       ├── Encabezado.jsx
-│   │       └── PiePagina.jsx
+│   │   │   ├── Encabezado.jsx
+│   │   │   ├── PiePagina.jsx
+│   │   │   └── SeccionProyectos.jsx
 │   │   └── ui/
 │   │       └── text-hover-effect.jsx
+│   ├── data/
+│   │   └── proyectos.js
 │   ├── pages/
 │   │   └── PaginaInicio.jsx
 │   ├── templates/
