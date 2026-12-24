@@ -1,4 +1,7 @@
 import autodocs from '../assets/proyectos/autodocs.png'
+import kaiju from '../assets/proyectos/kaiju.jpg'
+import sonidovivo from '../assets/proyectos/sonidovivo.png'
+import biblioteca from '../assets/proyectos/biblioteca.png'
 
 export const proyectos = [
   {
@@ -6,8 +9,8 @@ export const proyectos = [
     categoria: 'academico',
     titulo: 'App Kaiju',
     descripcion: 'App Android para gestión de inventario, catálogo y acceso por roles, con escáner QR/barras, alertas de stock y arquitectura híbrida (Room + API REST).',
-    imagen: null,
-    capturaPrincipal: null,
+    imagen: kaiju,
+    capturaPrincipal: kaiju,
     capturasAdicionales: [],
   },
   {
@@ -15,8 +18,8 @@ export const proyectos = [
     categoria: 'academico',
     titulo: 'Sonido Vivo',
     descripcion: 'Página web Frontend para gestión de stock creada con React, Vite y BootStrap destinada a la tienda musical Sonido Vivo.',
-    imagen: null,
-    capturaPrincipal: null,
+    imagen: sonidovivo,
+    capturaPrincipal: sonidovivo,
     capturasAdicionales: [],
   },
   {
@@ -24,8 +27,8 @@ export const proyectos = [
     categoria: 'academico',
     titulo: 'Gestor de biblioteca',
     descripcion: 'Sistema Backend de gestión para biblioteca universitaria basado en Java + Spring Boot.',
-    imagen: null,
-    capturaPrincipal: null,
+    imagen: biblioteca,
+    capturaPrincipal: biblioteca,
     capturasAdicionales: [],
   },
   {
